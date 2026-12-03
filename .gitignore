@@ -1,0 +1,4 @@
+.local-out/
+.qa/
+__pycache__/
+*.pyc
